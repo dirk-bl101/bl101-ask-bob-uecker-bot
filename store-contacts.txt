@@ -1,0 +1,40 @@
+SOURCE: "Who to Contact: Store Contacts" poster (printed and posted at the management desk / break area in stores), supplied by Dirk Armstrong 2026-11-30.
+TOPIC: Who to contact for each kind of store need, with Slack channel or phone number; key operational guidelines.
+
+DIRECTOR OF RETAIL (all general store needs and escalated issues)
+- Amanda Heglund, Director of Retail. Slack or (631) 764-0162.
+
+CUSTOMER SERVICE (returns, exchanges, customer concerns)
+- Retail CX Team: support and returns. Retail Store CX chat (Slack).
+- Amanda Heglund: customer appeasement approval. Slack or (631) 764-0162.
+
+HUMAN RESOURCES (see the HR poster in store and in OpsCenter)
+- General HR inbox: support. humanresources@BL101.com.
+- Jason Fingerhut: new hire training questions and support. Slack.
+
+OPERATIONS (contact by area of support)
+- Louis D'Amaro: IT, DOR, pricing issues, app logins and passwords. Slack or the IT channel.
+- Jason Fingerhut: POS, REDO and Save A Sale (POS training). Slack.
+- Louis D'Amaro: home office supplies (gift cards, lanyards, bags, Uline). Slack or (631) 697-1883.
+- Amanda Heglund: inventory and restock needs and approval. Slack or the restock sheet.
+- Louis D'Amaro: store-to-store transfers. Slack or (631) 697-1883.
+
+MARKETING (marketing needs, damaged signage, sign holders)
+- Amanda Heglund: store marketing needs. Slack or (631) 764-0162.
+
+VISUALS AND FLAGSHIP (new drops and floor moves; Store Manager first)
+- Amanda Heglund: visual merchandising support. Slack or (631) 764-0162.
+
+COMMUNITY EVENTS (shopping events)
+- Connor Cuccia, Community Events Captain. Slack.
+
+GENERAL SOP QUESTIONS
+- SlackBot: SOP support. Slack.
+
+FACILITIES (maintenance issues and lighting problems)
+- Jeff Litchfield and the facilities channel: work orders and maintenance. Slack (retail-store-facilities). After hours and weekends: (724) 799-0018.
+
+KEY OPERATIONAL GUIDELINES
+- OpsCenter checklists: submit opening checklists before opening and closing checklists after shift completion, daily. Updates are also sent at noon and 4 PM.
+- Restock sheets: submit weekly inventory requests via Google Sheets.
+- HR procedures: consult HR and your Director of Retail before starting employee terminations or disciplinary write-ups.

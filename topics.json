@@ -439,6 +439,40 @@
         "bluetooth",
         "reset"
       ]
+    },
+    {
+      "id": "store-contacts",
+      "title": "Who to contact: Director of Retail, Customer Service, HR, Operations, IT, POS/Redo/Save A Sale, supplies, transfers, marketing, visuals, community events, facilities; phone numbers and Slack channels",
+      "files": [
+        "store-contacts.txt"
+      ],
+      "keywords": [
+        "who do i contact",
+        "who should i contact",
+        "who do i call",
+        "who to call",
+        "who to contact",
+        "contact",
+        "phone number",
+        "number for",
+        "call",
+        "reach",
+        "who handles",
+        "who is in charge",
+        "amanda",
+        "louis",
+        "jason",
+        "connor",
+        "jeff",
+        "facilities",
+        "hr",
+        "human resources",
+        "it support",
+        "supplies",
+        "transfer",
+        "community events",
+        "director of retail"
+      ]
     }
   ],
   "max_topics_per_question": 2

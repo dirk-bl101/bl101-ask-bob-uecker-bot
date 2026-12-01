@@ -26,13 +26,16 @@ class Manuals(unittest.TestCase):
     def test_no_held_back_files(self):
         for name in os.listdir(core.MANUALS):
             self.assertNotIn("draft", name.lower())
-            self.assertNotIn("contacts", name.lower())
+            if name != "store-contacts.txt":  # approved posted contact poster
+                self.assertNotIn("contacts", name.lower())
             self.assertNotIn("hiring", name.lower())
 
     def test_no_stray_phone_numbers_except_cx_line(self):
         import re
         for name, text in DOCS.items():
             for m in re.findall(r"\(?\d{3}\)?[ -]\d{3}[ -]\d{4}", text):
+                if name == "store-contacts.txt":  # approved posted contact poster
+                    continue
                 self.assertEqual((name, m), ("bfcm-cx-info-sheet.txt", "631-649-7133"))
 
 
@@ -87,6 +90,7 @@ class Routing(unittest.TestCase):
     def test_keyword_fallback(self):
         self.assertEqual(core.keyword_topics("Will we price match a customer?", TOPICS, DOCS)[0], "bfcm-customer-rules")
         self.assertEqual(core.keyword_topics("what do I do with the Santa mailbox", TOPICS, DOCS)[0], "letters-to-santa")
+        self.assertEqual(core.keyword_topics("who do I call about facilities", TOPICS, DOCS)[0], "store-contacts")
         self.assertEqual(core.keyword_topics("zzz qqq", TOPICS, DOCS), [])
 
     def test_redo_question_routes(self):
@@ -170,9 +174,46 @@ class EngineParsing(unittest.TestCase):
         self.assertEqual(engine.extract_text(R(None)), "")
 
 
+class FlowAll(unittest.TestCase):
+    ctx = {"topics": TOPICS, "docs": DOCS, "prompt": core.load_prompt()}
+
+    def tearDown(self):
+        os.environ.pop("LOAD_ALL_DOCS", None)
+        os.environ.pop("MAX_DOC_CHARS", None)
+
+    def test_all_docs_sent_without_router(self):
+        seen = {}
+        def route(s, m): raise AssertionError("router must not run")
+        def answer(blocks, msgs): seen["t"] = blocks[1]["text"]; return ("ok", 0.1)
+        thread = [{"user": "U1", "text": "<@UBOT> how do I use redo"}]
+        self.assertEqual(core.respond(thread, BOT, self.ctx, route, answer), "ok")
+        for n in core.all_doc_names(TOPICS, DOCS):
+            self.assertIn(n, seen["t"])
+
+    def test_any_question_gets_docs_even_with_no_keywords(self):
+        called = {}
+        def answer(blocks, msgs): called["ok"] = True; return ("ok", 0.1)
+        core.respond([{"user": "U1", "text": "zzz qqq"}], BOT, self.ctx, None, answer)
+        self.assertTrue(called["ok"])
+
+    def test_falls_back_to_routing_when_too_big(self):
+        os.environ["MAX_DOC_CHARS"] = "100"
+        self.assertFalse(core.load_all_mode(TOPICS, DOCS))
+
+    def test_can_be_switched_off(self):
+        os.environ["LOAD_ALL_DOCS"] = "0"
+        self.assertFalse(core.load_all_mode(TOPICS, DOCS))
+
+
 class Flow(unittest.TestCase):
     ctx = {"topics": TOPICS, "docs": DOCS, "prompt": core.load_prompt()}
     thread = [{"user": "U1", "text": "<@UBOT> will we price match?"}]
+
+    def setUp(self):
+        os.environ["LOAD_ALL_DOCS"] = "0"
+
+    def tearDown(self):
+        os.environ.pop("LOAD_ALL_DOCS", None)
 
     def test_happy_path_sends_only_routed_docs(self):
         seen = {}
