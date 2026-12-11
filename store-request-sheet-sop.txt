@@ -1,0 +1,25 @@
+SOURCE: "Retail Store Request Sheet - SKU Entry & Weekly Submission SOP" (PDF supplied by Dirk Armstrong, 2026-12-11). Department: Retail.
+TOPIC: Submitting weekly merchandise/restock requests for Planning & Allocation (P&A) in the Store Request Google Sheet; SKU lookup; Sunday deadline.
+
+Purpose: a consistent weekly process for submitting store merchandise requests so Planning & Allocation (P&A) can review them and prepare restocks.
+
+1. Accessing the sheet: open the Store Request Google Sheet and go to the first tab, where all retail store requests are entered.
+
+2. Entering a request. Retail completes ONLY these four columns:
+- Column A, DATE ENTERED: the date the request is submitted.
+- Column B, STORE: the requesting store name or number.
+- Column C, SKU: the SKU of the merchandise being requested.
+- Column D, STORE NOTES: optional; add details when needed to explain the store's need.
+How to find the right SKU (three ways): (1) type it directly if you know it; (2) open the "Core Sku List" tab at the bottom of the spreadsheet, find the merchandise, and copy and paste its SKU into the main request tab; (3) search the POS by product name, verify the correct item, and enter its SKU. Always verify the SKU before submitting.
+
+3. Automatic product information: once the SKU is entered, the sheet fills in collection, description, size, core/fashion classification, launch date and inventory information. Retail does not fill these in. The other columns are for automated information and P&A review and tracking; retail should not enter or change them.
+
+4. Weekly deadline: update the sheet through the week as needs come up.
+- Monday to Saturday: enter new requests as needed.
+- Sunday: finalize all requests for the week. Check that dates, store information and SKUs are accurate and that notes are included.
+- Monday: P&A reviews the completed sheet, checks inventory and restock eligibility, and starts preparing store restocks.
+Sunday is the weekly cutoff so P&A has a complete list for Monday.
+
+5. Final checklist before Sunday: date entered; correct store; correct SKU entered and verified; store notes when applicable; each SKU request on its own row; all weekly requests finalized by Sunday.
+
+Expected outcome: a central, consistent way for Retail to tell P&A what merchandise it needs, so SKUs are accurate, store needs are visible, and weekly restocks are more efficient.
