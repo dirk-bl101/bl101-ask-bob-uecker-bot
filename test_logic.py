@@ -91,6 +91,7 @@ class Routing(unittest.TestCase):
         self.assertEqual(core.keyword_topics("Will we price match a customer?", TOPICS, DOCS)[0], "bfcm-customer-rules")
         self.assertEqual(core.keyword_topics("what do I do with the Santa mailbox", TOPICS, DOCS)[0], "letters-to-santa")
         self.assertEqual(core.keyword_topics("who do I call about facilities", TOPICS, DOCS)[0], "store-contacts")
+        self.assertEqual(core.keyword_topics("how do I submit the store request sheet", TOPICS, DOCS)[0], "store-request-sheet")
         self.assertEqual(core.keyword_topics("zzz qqq", TOPICS, DOCS), [])
 
     def test_redo_question_routes(self):

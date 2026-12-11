@@ -473,6 +473,29 @@
         "community events",
         "director of retail"
       ]
+    },
+    {
+      "id": "store-request-sheet",
+      "title": "Store Request Sheet: weekly restock/merchandise requests to P&A, SKU entry, Core Sku List, Sunday deadline",
+      "files": [
+        "store-request-sheet-sop.txt"
+      ],
+      "keywords": [
+        "request sheet",
+        "store request",
+        "restock request",
+        "restock sheet",
+        "p&a",
+        "planning and allocation",
+        "allocation",
+        "sku",
+        "core sku",
+        "sunday deadline",
+        "request a restock",
+        "need more",
+        "inventory request",
+        "weekly request"
+      ]
     }
   ],
   "max_topics_per_question": 2
