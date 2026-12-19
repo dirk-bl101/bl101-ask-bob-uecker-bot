@@ -496,6 +496,34 @@
         "inventory request",
         "weekly request"
       ]
+    },
+    {
+      "id": "holiday-promo-codes",
+      "title": "December 2026 POS promo codes: Holiday Sale code HOLPOS26 (12/19-12/24, excludes Movie Collection, rings on top of 50% off) and $20 off $100 Bounceback coupon code POSWINBACK (12/26-12/31)",
+      "files": [
+        "holiday-promo-codes-dec-2026.txt"
+      ],
+      "keywords": [
+        "holpos26",
+        "poswinback",
+        "promo code",
+        "coupon code",
+        "discount code",
+        "code for the sale",
+        "holiday sale",
+        "pre holiday sale",
+        "bounceback",
+        "bounce back",
+        "winback",
+        "$20 off $100",
+        "20 off 100",
+        "bounceback coupon",
+        "movie collection",
+        "what code",
+        "which code",
+        "christmas sale",
+        "50% off"
+      ]
     }
   ],
   "max_topics_per_question": 2
