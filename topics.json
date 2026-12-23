@@ -257,6 +257,7 @@
       "title": "Redo: how to process returns and exchanges in POS (Redo tile), return methods, variant exchange, returns without a receipt, returns stuck in progress",
       "files": [
         "redo-returns-and-exchanges-sop.txt",
+        "resetting-online-return-in-redo-sop.txt",
         "holiday-reminders-gift-returns.txt",
         "returns-without-proof-of-purchase.txt",
         "redo-returns-stuck-in-progress.txt"
@@ -288,7 +289,16 @@
         "final sale",
         "store credit",
         "merge accounts",
-        "mystery item"
+        "mystery item",
+        "reset return",
+        "reset an online return",
+        "online return",
+        "find existing return",
+        "manage return",
+        "already has a return",
+        "duplicate order",
+        "reopen return",
+        "return label"
       ]
     },
     {

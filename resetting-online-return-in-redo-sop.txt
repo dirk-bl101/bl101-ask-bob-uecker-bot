@@ -1,0 +1,50 @@
+SOURCE: SOP Resetting an Online Return in REDO (PDF supplied by Dirk Armstrong, Dec 23, 2026).
+TOPIC: Resetting a return started online so it can be processed in store without a duplicate order.
+
+SOP: Resetting an Online Return in REDO
+Purpose: To reset an online return so it can be processed in-store without creating a duplicate order.
+
+Step 1: Find the Original Order
+
+You can locate the order in either of two ways:
+
+Option 1: Through Shopify POS
+
+1. Open the customer's original order.
+2. Select REDO Returns & Exchanges V2.
+
+Option 2: Through the REDO Tile
+
+1. Open the REDO tile.
+2. Select Find Existing Return.
+3. Enter the original order number.
+
+Step 2: Reset the Existing Return
+
+1. If a return already exists, you will see a banner stating "This order already has a return."
+2. Select Manage Return.
+3. Click Reset Return and confirm.
+
+This will cancel the existing online return in progress and voids the unused return shipping label.
+
+Step 3: Process the Return In-Store
+
+Once the return has been reset:
+
+1. Start a new return on the original order through REDO.
+2. Select the items and appropriate return method.
+3. Complete the transaction through the Shopify POS cart as usual.
+
+Important Reminders
+
+- Already Processed Returns: If the return has already been processed, it must first be reopened
+in the REDO dashboard before it can be reset. Please note that If the Return/Exchange was
+processed as a refund, this cannot be reset and is final, refunded back to the original payment
+method.
+- Missing Find Existing Return Option: If you do not see this option in the REDO tile, reach out
+for assistance.
+
+Remember: Always reset the existing online return before starting a new in-store return to avoid duplicate
+orders.
+
+GOAL: Properly reset online returns and complete all in-store returns through REDO.
