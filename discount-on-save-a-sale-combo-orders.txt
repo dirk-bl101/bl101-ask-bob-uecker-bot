@@ -1,6 +1,8 @@
 SOURCE: Slack #sop-stores canvas "Discount Application on Save-a-Sale / In-Store Combo Orders", posted 2026-06-29 by Kristin Keys. Applies to: Store Managers, ASMs, Key Holders.
 TOPIC: A customer buys in store and places a Save-a-Sale (online) order in the same transaction and a discount could not be applied.
 
+CURRENT RULE (Holiday Reminders, Dec 23, 2026): Never combine a Save-a-Sale with an in-store purchase in one transaction. The steps below are only for fixing an order where that already happened or a discount was missed.
+
 Purpose: Provide a clear process when a customer makes both an in-store purchase and a Save-a-Sale (online) order in the same transaction and a discount (WELCOME20, GovX, Rewards, event-specific) cannot be applied at checkout.
 
 When this happens:

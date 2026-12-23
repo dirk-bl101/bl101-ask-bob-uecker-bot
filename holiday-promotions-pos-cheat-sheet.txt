@@ -1,0 +1,42 @@
+SOURCE: Holiday Promotions & POS Cheat Sheet, December 2026 (PDF supplied by Dirk Armstrong, Dec 23, 2026).
+TOPIC: What is live, what stacks, promo restrictions, GOVX, SAS20%, bounceback coupons, Movie Collection.
+NOTE: "Holiday Sale 50% off" on this sheet is the Holiday 50% one-product drop. The storewide offer is 20% off with code HOLPOS26, which combines with that 50% off on eligible items.
+
+1. WHAT'S CURRENTLY LIVE
+- HOLPOS26: 20% off promotional code.
+- Holiday Sale: 50% off.
+- New Movie Collection: full price; excluded from promotional discounts.
+- Points Rewards: temporarily unavailable while the holiday sale is active.
+
+2. What Can Stack?
+CAN STACK
+
+- HOLPOS26 + Holiday 50% Off: The 20% promotional code can be combined with the
+50% off sale on eligible items.
+
+CANNOT STACK
+
+- Reward Points + Sales: Reward points cannot be combined with sales or in-store
+promotions.
+- Multiple Discount Codes: Only one discount code can be used per transaction.
+- Online + In-Store Promotions: Online promotions cannot be combined with in-store
+promotions.
+
+3. Important Promotion Restrictions
+- GOVX: The GOVX code cannot be used right now. (only for movie collection)
+- SAS20%: Do not use SAS20% as an additional discount on top of the holiday sale. It is
+only intended as a backup if HOLPOS26 is not working. HOLPOS26 is currently working.
+- HOLPOS26 Issues: If the code is not working, reach out in the CX Slack chat
+immediately rather than substituting another discount.
+- Bounce Back Coupons: Cannot be used right now during the sale. This includes
+coupons mailed to customers or handed out in-store. Only used for Movie collection
+
+4. Movie Collection Reminder
+- The new Movie Collection / Movie Theater Drop remains full price.
+- HOLPOS26 can still be used in a transaction that includes Movie Collection items and
+other eligible products.
+- The discount applies to eligible products only. Movie Collection items remain full price.
+- Can use bounceback coupon for this collection only, currently.
+
+GOAL: Consistent promotion execution, confident associates, and a smooth customer
+experience.

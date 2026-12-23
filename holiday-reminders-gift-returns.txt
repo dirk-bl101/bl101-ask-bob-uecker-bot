@@ -1,45 +1,71 @@
-SOURCE: Holiday Reminders & Important Steps (PDF supplied by Dirk Armstrong, Dec 21, 2026).
-TOPIC: Gift returns without a receipt and gift returns through Redo during the holidays.
+SOURCE: Holiday Reminders & Important POS Steps (PDF supplied by Dirk Armstrong, Dec 23, 2026). Supersedes the earlier Holiday Reminders.
+TOPIC: Gift returns, Redo, returns and exchanges, store credit and gift cards, Save-a-Sale, customer accounts, mystery items.
 
-Holiday Reminders & Important Steps!
+HOLIDAY REMINDERS & IMPORTANT POS
+STEPS
+Associate Quick Reference
+
 1. Gift Returns Without a Receipt
-
 First, check the price tag!
 
--​ If the price is printed on the original manufacturer tag (not a sticker applied by one of our
-  pricing guns), the item came from wholesale.
--​ Wholesale items must be returned directly to the specific wholesaler. We cannot process
-  these returns in-store.
+- If the price is printed on the original manufacturer tag (not a sticker applied by one of our
+pricing guns), the item came from wholesale.
+- Wholesale items must be returned directly to the specific wholesaler. We cannot process
+these returns in-store.
 
 If there is no original manufacturer price tag:
 
-1.​ Ask who purchased the gift.
-2.​ See if the customer has that person's phone number or email.
-3.​ Look up the purchaser's account. The original transaction may be linked to their account.
+1. Ask who purchased the gift.
+2. See if the customer has that person's phone number or email.
+3. Look up the purchaser's account. The original transaction may be linked to their account.
 
 Last Resort: Unverified Return
 
 If you cannot locate the original purchase:
 
-1.​ Enter the purchaser's account information.
-2.​ Find the unverified return option directly underneath Orders.
-3.​ Search for the item and select the correct size.
-4.​ Refund to a Digital Gift Card, which will be sent to the customer's email.
+1. Enter the current purchaser's account information.
+2. Find the unverified return option directly underneath Orders.
+3. Search for the item and select the correct size.
+4. Refund to a Digital Gift Card, which will be sent to the customer's email.
 
 2. Processing Gift Returns Through REDO
-
 Gift returns must use the dedicated Gift Return option, NOT the standard Return or Exchange
 workflow.
 
-1.​ Open REDO Returns/Exchanges.
-2.​ Select Start Gift Return.
-3.​ Enter the customer's email address, first name, and last name.
-4.​ Click Start Gift Return to proceed.
+1. Open REDO Returns/Exchanges.
+2. Select Start Gift Return.
+3. Enter the customer's email address, first name, and last name.
+4. Double check for spelling.
+5. Click Start Gift Return to proceed.
 
-The Holiday Standard
+3. Returns & Exchanges
+- If a return was started online, the online portal must be reset before processing it in-store
+to avoid creating a duplicate order.
+- Original shipping charges are NEVER refunded.
+- Double-check which order you are refunding (online vs. in-store).
+- All final sale mistakes must be directed to info@bl101.com.
+- Continue processing verified returns and exchanges through REDO. Follow the
+approved unverified return procedure when a receipt or original order cannot be located.
 
-Make the process as easy as possible for the customer while following the correct procedures. If
-you're unsure at any point, ask a manager for help.
+4. Store Credit & Gift Cards
+- Read the customer's email address and name spelling back to them before issuing
+credit.
+- Confirm the digital gift card or store credit was successfully sent.
+- Separate or discard used gift cards so they do not accidentally go back into the drawer.
 
-Remember, every customer interaction is an opportunity to make a great impression, even when
-they're coming in for a return!
+5. Save-a-Sales & Customer Accounts
+-   Never combine a Save-a-Sale with an in-store purchase in one transaction.
+-   Collect the customer's email and phone number during sign-ups.
+-   Make sure marketing is turned on with the customer's permission.
+-   All account merge requests must be sent to info@bl101.com.
+
+6. Mystery Items
+- Mystery items can NEVER be ordered, returned, or exchanged.
+- Direct any questions regarding mystery items to info@bl101.com.
+
+THE HOLIDAY STANDARD
+Double-check your work, confirm customer information before completing transactions, and
+follow the correct procedures. If you're unsure how to proceed, ask a manager.
+
+Every customer interaction is an opportunity to make a great impression, even when they're
+coming in for a return!

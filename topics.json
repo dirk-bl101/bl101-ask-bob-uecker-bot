@@ -283,7 +283,12 @@
         "start gift return",
         "returning a gift",
         "wholesale return",
-        "holiday reminders"
+        "holiday reminders",
+        "shipping charges",
+        "final sale",
+        "store credit",
+        "merge accounts",
+        "mystery item"
       ]
     },
     {
@@ -576,6 +581,28 @@
         "catcher in the wry",
         "bob uecker bio",
         "about bob uecker"
+      ]
+    },
+    {
+      "id": "holiday-pos-cheat-sheet",
+      "title": "Holiday Promotions and POS cheat sheet: what is live, what stacks, GOVX, SAS20%, bounceback coupons, reward points, Movie Collection",
+      "files": [
+        "holiday-promotions-pos-cheat-sheet.txt",
+        "holiday-promo-codes-dec-2026.txt"
+      ],
+      "keywords": [
+        "what can stack",
+        "stack",
+        "cheat sheet",
+        "what's live",
+        "govx",
+        "sas20",
+        "reward points",
+        "points",
+        "multiple codes",
+        "online promotion",
+        "holpos26 not working",
+        "movie theater drop"
       ]
     }
   ],
